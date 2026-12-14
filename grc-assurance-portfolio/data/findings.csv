@@ -1,0 +1,5 @@
+id,control_id,risk_id,title,severity,status,owner,due,action,retest_criteria
+F01,C01,R01,Missing continued-access approvals,High,Open,IAM Manager,2026-12-21,Validate all privileged roles; remove unnecessary access; enforce review sign-off,Fresh role export and signed review; verify removals
+F02,C02,R02,Overdue critical patches,High,In progress,IT Operations,2026-12-10,Resolve overdue patches and enforce exception escalation,Fresh patch report and exception approvals
+F03,C03,R03,Critical vulnerabilities overdue,High,Open,Security Operations,2026-12-18,Resolve overdue items and implement SLA alerts,Rescan and verify ticket timestamps
+F04,C05,R05,Missing recovery test evidence,High,In progress,Resilience Manager,2026-12-23,Perform documented recovery test and retain sign-off,Observe restore or inspect fresh test report and sign-off

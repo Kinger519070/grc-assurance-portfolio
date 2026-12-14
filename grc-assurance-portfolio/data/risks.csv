@@ -1,0 +1,7 @@
+id,title,owner,inherent_likelihood,inherent_impact,residual_likelihood,residual_impact,target_likelihood,target_impact,control_id,response
+R01,Excessive privileged access,IAM Manager,4,5,3,5,2,5,C01,Mitigate
+R02,Delayed critical security patches,IT Operations,4,5,3,4,2,4,C02,Mitigate
+R03,Unresolved critical vulnerabilities,Security Operations,4,5,4,4,2,4,C03,Mitigate
+R04,Unauthorised production changes,Change Manager,3,5,2,4,2,4,C04,Monitor
+R05,Failed recovery of policy systems,Resilience Manager,4,5,3,5,2,5,C05,Mitigate
+R06,Supplier security failure,Supplier Risk Manager,4,5,2,5,2,5,C06,Monitor

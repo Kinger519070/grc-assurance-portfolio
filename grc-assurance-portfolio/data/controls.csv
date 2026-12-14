@@ -1,0 +1,7 @@
+id,title,risk_id,iso27001_annex_a,frequency,owner,objective,evidence_required
+C01,Quarterly privileged access review,R01,8.2,Quarterly,IAM Manager,All privileged assignments reviewed and approved; unnecessary access removed.,"Access inventory, review sign-off, removal tickets"
+C02,Critical patch compliance,R02,8.8,Monthly,IT Operations,Critical patches applied within 14 days or approved exception.,"Patch inventory, deployment timestamps, exception register"
+C03,Vulnerability remediation,R03,8.8,Monthly,Security Operations,Critical vulnerabilities resolved within 15 days or approved exception.,"Scan exports, tickets, exception register"
+C04,Production change approval,R04,8.32,Per change,Change Manager,Production changes approved and tested before implementation.,"Change tickets, approvals, test records"
+C05,Recovery testing,R05,8.13,Quarterly,Resilience Manager,Quarterly restore test demonstrates successful recovery.,"Restore test report, timestamps, sign-off"
+C06,Supplier security assurance,R06,"5.19, 5.22",Annual,Supplier Risk Manager,Critical suppliers assessed and findings tracked.,"Due diligence records, assurance reports, action log"

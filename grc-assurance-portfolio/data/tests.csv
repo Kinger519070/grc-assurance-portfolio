@@ -1,0 +1,66 @@
+id,control_id,item,criterion,result,observation,provenance
+E-C01-01,C01,C01-ITEM-01,Continued-access approval,Fail,No documented continued-access approval,Synthetic
+E-C01-02,C01,C01-ITEM-02,Continued-access approval,Fail,No documented continued-access approval,Synthetic
+E-C01-03,C01,C01-ITEM-03,Continued-access approval,Fail,No documented continued-access approval,Synthetic
+E-C01-04,C01,C01-ITEM-04,Continued-access approval,Fail,No documented continued-access approval,Synthetic
+E-C01-05,C01,C01-ITEM-05,Continued-access approval,Fail,No documented continued-access approval,Synthetic
+E-C01-06,C01,C01-ITEM-06,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-07,C01,C01-ITEM-07,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-08,C01,C01-ITEM-08,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-09,C01,C01-ITEM-09,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-10,C01,C01-ITEM-10,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-11,C01,C01-ITEM-11,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-12,C01,C01-ITEM-12,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-13,C01,C01-ITEM-13,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-14,C01,C01-ITEM-14,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-15,C01,C01-ITEM-15,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-16,C01,C01-ITEM-16,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-17,C01,C01-ITEM-17,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-18,C01,C01-ITEM-18,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-19,C01,C01-ITEM-19,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-20,C01,C01-ITEM-20,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-21,C01,C01-ITEM-21,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-22,C01,C01-ITEM-22,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-23,C01,C01-ITEM-23,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-24,C01,C01-ITEM-24,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C01-25,C01,C01-ITEM-25,Continued-access approval,Pass,Required evidence present in synthetic record,Synthetic
+E-C02-01,C02,C02-ITEM-01,Patch within 14 days or exception,Fail,Patch overdue; no approved exception,Synthetic
+E-C02-02,C02,C02-ITEM-02,Patch within 14 days or exception,Fail,Patch overdue; no approved exception,Synthetic
+E-C02-03,C02,C02-ITEM-03,Patch within 14 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C02-04,C02,C02-ITEM-04,Patch within 14 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C02-05,C02,C02-ITEM-05,Patch within 14 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C02-06,C02,C02-ITEM-06,Patch within 14 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C02-07,C02,C02-ITEM-07,Patch within 14 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C02-08,C02,C02-ITEM-08,Patch within 14 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C02-09,C02,C02-ITEM-09,Patch within 14 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C02-10,C02,C02-ITEM-10,Patch within 14 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C03-01,C03,C03-ITEM-01,Remediation within 15 days or exception,Fail,Critical item overdue; no approved exception,Synthetic
+E-C03-02,C03,C03-ITEM-02,Remediation within 15 days or exception,Fail,Critical item overdue; no approved exception,Synthetic
+E-C03-03,C03,C03-ITEM-03,Remediation within 15 days or exception,Fail,Critical item overdue; no approved exception,Synthetic
+E-C03-04,C03,C03-ITEM-04,Remediation within 15 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C03-05,C03,C03-ITEM-05,Remediation within 15 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C03-06,C03,C03-ITEM-06,Remediation within 15 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C03-07,C03,C03-ITEM-07,Remediation within 15 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C03-08,C03,C03-ITEM-08,Remediation within 15 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C03-09,C03,C03-ITEM-09,Remediation within 15 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C03-10,C03,C03-ITEM-10,Remediation within 15 days or exception,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-01,C04,C04-ITEM-01,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-02,C04,C04-ITEM-02,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-03,C04,C04-ITEM-03,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-04,C04,C04-ITEM-04,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-05,C04,C04-ITEM-05,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-06,C04,C04-ITEM-06,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-07,C04,C04-ITEM-07,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-08,C04,C04-ITEM-08,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-09,C04,C04-ITEM-09,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C04-10,C04,C04-ITEM-10,Prior approval and test evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C05-01,C05,C05-ITEM-01,Successful restore evidence,Fail,Restore test evidence missing,Synthetic
+E-C05-02,C05,C05-ITEM-02,Successful restore evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C05-03,C05,C05-ITEM-03,Successful restore evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C05-04,C05,C05-ITEM-04,Successful restore evidence,Pass,Required evidence present in synthetic record,Synthetic
+E-C06-01,C06,C06-ITEM-01,Assessment and action tracking,Pass,Required evidence present in synthetic record,Synthetic
+E-C06-02,C06,C06-ITEM-02,Assessment and action tracking,Pass,Required evidence present in synthetic record,Synthetic
+E-C06-03,C06,C06-ITEM-03,Assessment and action tracking,Pass,Required evidence present in synthetic record,Synthetic
+E-C06-04,C06,C06-ITEM-04,Assessment and action tracking,Pass,Required evidence present in synthetic record,Synthetic
+E-C06-05,C06,C06-ITEM-05,Assessment and action tracking,Pass,Required evidence present in synthetic record,Synthetic
+E-C06-06,C06,C06-ITEM-06,Assessment and action tracking,Pass,Required evidence present in synthetic record,Synthetic
